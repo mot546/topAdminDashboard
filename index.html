@@ -10,21 +10,40 @@
     
     <div class="sidebar">
         <h1 ><img src="./icons/view-dashboard.svg" class="icons" alt="dashboard icon">Dashboard</h1>
-        <ul class="upperMenu">
-            <li><img src="" alt="">Home</li>
-            <li>Profile</li>
-            <li>Messages</li>
-            <li>History</li>
-            <li>Tasks</li>
-            <li>Communities</li>
+        <ul class="upperMenu menu">
+            <li><a href=""><img src="./icons/home.svg" alt="" class="icons dashboard-icon">Home</a></li>
+            <li><a href=""><img src="./icons/account-box-outline.svg" alt="" class="icons dashboard-icon">Profile</a></li>
+            <li><a href=""><img src="./icons/message.svg" class="icons dashboard-icon" alt="">Messages</a></li>
+            <li><a href=""><img src="./icons/history.svg" alt="" class="icons dashboard-icon">History</a></li>
+            <li><a href=""><img src="./icons/note-multiple.svg" alt="" class="icons dashboard-icon">Tasks</a></li>
+            <li><a href=""><img src="./icons/account-group.svg" alt="" class="icons dashboard-icon">Communities</a></li>
         </ul>
-        <ul class="belowMenu">
-            <li>Settings</li>
-            <li>Support</li>
-            <li>Privacy</li>
+        <ul class="belowMenu menu">
+            <li><a href=""><img src="./icons/cog.svg" alt="" class="icons dashboard-icon">Settings</a></li>
+            <li><a href=""><img src="./icons/help-box.svg" alt="" class="icons dashboard-icon">Support</a></li>
+            <li><a href=""><img src="./icons/shield-check.svg" alt="" class="icons dashboard-icon">Privacy</a></li>
         </ul>
     </div>
-    <div class="header"></div>
+    <div class="header">
+        <div class="top-header">
+            <div class="search-group"><label for="search" class="magnify" ><img src="./icons/magnify.svg"class="header-icon"></label>
+            <input type="search" id="search" placeholder="  search..."></div>
+            <div class="right-group-top-header">
+                <img src="./icons/bell-ring.svg" class="header-icon">
+                <div class="image-placeholder"></div>
+                <p class="name">Tom Jaucian</p>
+            </div>
+        </div>
+
+        <div class="bottom-header">
+            <div class="image-placeholder2"></div>
+            <div class="name-hi"><p>Hi there,</p> <h1>Tom Jaucian</h1></div>
+            <button class="bot-header-button">New</button>
+            <button class="bot-header-button">Upload</button>
+            <button class="bot-header-button">Share</button>
+        </div>
+    </div>
+
     <div class="main"></div>
 </body>
 </html>
